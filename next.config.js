@@ -4,9 +4,7 @@ const nextConfig = {
   trailingSlash: true,
   images: {
     unoptimized: true
-  },
-  assetPrefix: process.env.NODE_ENV === 'production' ? '/langjihao-portfolio' : '',
-  basePath: process.env.NODE_ENV === 'production' ? '/langjihao-portfolio' : '',
+  }
 }
 
 module.exports = nextConfig
